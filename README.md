@@ -1,26 +1,26 @@
 # 💰 FinSight AI – AI Powered Personal Finance Advisor
 
-An intelligent personal finance management application built using **Python, Streamlit, SQLite, Pandas, and Machine Learning** to help users track spending, analyze financial behavior, predict expenses, and generate professional reports.
+An intelligent personal finance management application built using **Python, Streamlit, SQLite, Pandas, and Machine Learning** to help users track spending, analyze financial behavior, predict expenses, and generate professional financial reports.
 
 ---
 
 ## 📌 Project Overview
 
-FinSight AI helps users manage finances through a clean dashboard and AI-driven insights.
+FinSight AI is a smart personal finance management system designed to help users make informed financial decisions through analytics and AI-powered insights.
 
-Users can:
+### Users can:
 
 * Create accounts and log in securely
 * Track income and expenses
 * Monitor financial health
-* Predict future spending
-* Set goals and budgets
+* Predict future spending trends
+* Set financial goals and budgets
 * Generate downloadable PDF reports
 * Receive smart spending alerts
 
 ---
 
-# 🚀 Features
+## 🚀 Features
 
 ✅ User Login & Signup
 ✅ Multi-User Data Management
@@ -36,7 +36,7 @@ Users can:
 
 ---
 
-# 🏗️ Project Workflow
+## 🏗️ Project Workflow
 
 User Login
 ↓
@@ -50,26 +50,26 @@ Generate Insights
 ↓
 Predict Expenses
 ↓
-Create Financial Reports
+Generate PDF Reports
 
 ---
 
-# 🖥️ Tech Stack
+## 🖥️ Tech Stack
 
-| Technology | Purpose          |
-| ---------- | ---------------- |
-| Python     | Core Programming |
-| Streamlit  | Web Application  |
-| SQLite     | Database         |
-| Pandas     | Data Processing  |
-| Plotly     | Visualization    |
-| ReportLab  | PDF Generation   |
+| Technology | Purpose            |
+| ---------- | ------------------ |
+| Python     | Core Programming   |
+| Streamlit  | Web Application    |
+| SQLite     | Database           |
+| Pandas     | Data Processing    |
+| Plotly     | Data Visualization |
+| ReportLab  | PDF Generation     |
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
-```plaintext
+```text
 FinSightAI/
 │
 ├── assets/
@@ -79,13 +79,12 @@ FinSightAI/
 ├── create_db.py
 ├── README.md
 ├── requirements.txt
-├── users.csv
-└── transactions.csv
+└── .gitignore
 ```
 
 ---
 
-# 📸 Application Screenshots
+## 📸 Application Screenshots
 
 ### Login Page
 
@@ -97,11 +96,11 @@ FinSightAI/
 
 ### Analytics
 
-![Analytics](assets/screenshots/analytics1.png)
+![Analytics](assets/screenshots/analytics1_1.png)
 
 ### Budget Planner
 
-![Budget](assets/screenshots/budget_planner_1.png)
+![Budget](assets/screenshots/budget_planner1.png)
 
 ### Smart Alerts
 
@@ -113,12 +112,12 @@ FinSightAI/
 
 ---
 
-# ⚙️ Installation
+## ⚙️ Installation
 
-Clone the repository:
+Clone repository:
 
 ```bash
-git clone YOUR_GITHUB_LINK
+git clone YOUR_GITHUB_REPOSITORY_LINK
 ```
 
 Move into project:
@@ -141,7 +140,7 @@ streamlit run app.py
 
 ---
 
-# 📈 Future Enhancements
+## 📈 Future Enhancements
 
 * Cloud Deployment
 * Mobile Application
@@ -151,13 +150,10 @@ streamlit run app.py
 
 ---
 
-# 👩‍💻 Developed By
+## 👩‍💻 Developed By
 
 **Reshmitha Kukati**
 
-Python | Data Analytics | Machine Learning | Finance Dashboard Development
+Python • Data Analytics • Machine Learning • Finance Dashboard Development
 
----
-
-⭐ If you liked this project, give it a star on GitHub.
-
+⭐ If you found this project useful, consider starring the repository.
